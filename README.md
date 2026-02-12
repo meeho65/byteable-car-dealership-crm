@@ -1,11 +1,10 @@
 # Byteable AI Challenge: Car Dealership CRM
 
 **Applicant Name:** Meenhoon Khan
-**Role Applied For:** [/Paid Internship / Paid Role]
+**Role Applied For:** Paid Internship / Paid Role
 
 ## 📹 Demo Video
-**Loom Link:** (https://youtu.be/zSBRBg-R9W4)
-*(Please ensure the video covers the Byteable Web -> VS Code workflow, feature demo, and code walkthrough)*
+**Loom Link:** https://youtu.be/zSBRBg-R9W4
 
 ---
 
@@ -13,11 +12,11 @@
 This project is a Base CRM for a **[Law Firm / Car Dealership / Ad Agency]** built using the Byteable AI workflow.
 
 ### Core Features Implemented
-- [ ] **CRM Core:** Contacts, Deals/Pipeline, Notes/Tasks
+- [ ] **CRM Core:** Contacts, Deals
 - [ ] **Dashboard:** High-level analytics widgets
-- [ ] **Behavior Tracking:** Event logging (e.g., login, deal update)
-- [ ] **Agentic Workflow:** [Name of your agent, e.g., "Lead Follow-up Bot"]
-- [ ] **Public API:** [Name of API, e.g., Google OAuth]
+- [ ] **Behavior Tracking:** Update, Edit, Deletete
+- [ ] **Agentic Workflow:** OpenAi API for car AI generated car description
+- [ ] **Public API:** OpenAI
 
 ---
 
@@ -29,14 +28,14 @@ This project is a Base CRM for a **[Law Firm / Car Dealership / Ad Agency]** bui
 ---
 
 ## 🤖 The Agentic Workflow
-**Agent Name:** [e.g., Stale Deal Activator]
+**Agent Name:** Deal description provider
 **Description:**
-[Briefly explain what your agent does. Example: "The agent scans for deals that haven't been updated in 7 days, generates a suggested email draft using a template, and creates a task for the user to review it."]
+[Briefly explain what your agent does. Example: "Agent takes make, model year and price of car and generate the description how is the deal"]
 
 **How to test it:**
-1. Go to [Page/Route]
-2. Click [Button Name]
-3. Observe [Expected Result]
+1. Go to Add vehicle 
+2. Click save
+3. Observe Description
 
 ---
 
@@ -103,11 +102,9 @@ npm run dev
 ## ⚖️ Trade-offs & Future Improvements
 Due to the 4-hour timebox, I made the following decisions:
 
-**Trade-off:** [e.g., Used basic styling for the login page to focus on the Agent logic.]
-**Trade-off:** [e.g., Hardcoded the specific email template for the agent instead of making it dynamic.]
+**Trade-off:** functionalities are not much, auth isnt implemented
 
 **What I'd do next:**
-- [Improvement 1]
-- [Improvement 2]
+- Implement customer side, Add AI chat bot for customer ease, auth
 
 ---
