@@ -4,7 +4,7 @@
 **Role Applied For:** [/Paid Internship / Paid Role]
 
 ## 📹 Demo Video
-**Loom Link:** [Insert your Loom video link here]
+**Loom Link:** (https://youtu.be/zSBRBg-R9W4)
 *(Please ensure the video covers the Byteable Web -> VS Code workflow, feature demo, and code walkthrough)*
 
 ---
