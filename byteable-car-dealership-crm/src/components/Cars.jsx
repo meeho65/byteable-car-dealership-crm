@@ -8,7 +8,8 @@ export default function Cars({ cars = [], searchTerm = "", onEdit, onDelete }) {
     (car.make || "").toLowerCase().includes(term) ||
     (car.model || "").toLowerCase().includes(term) ||
     (car.year ?? "").toString().includes(searchTerm) ||
-    (car.price ?? "").toString().includes(searchTerm)
+    (car.price ?? "").toString().includes(searchTerm) ||
+    (car.desciption || "").toLowerCase().includes(term)
   );
 
   return (
@@ -66,7 +67,19 @@ export default function Cars({ cars = [], searchTerm = "", onEdit, onDelete }) {
                     <BadgeDollarSign size={14} />
                     {car.price ?? "—"}
                   </span>
+                
+                  
                 </div>
+                <div className="text-xs text-neutral-500 mt-1">AI generated Description</div>
+
+                <div className="pt-3 border-t border-white/5 mt-3">
+  <p className="text-sm text-neutral-400 leading-relaxed whitespace-pre-wrap break-words">
+    {car.description?.trim()
+      ? car.description
+      : "I connected the OpenAI API for automatic vehicle description generation, but due to billing requirements (quota limit), the AI feature was disabled and vehicles are currently saved without generated descriptions."}
+  </p>
+</div>
+
 
                 {/* Actions */}
                 <div className="pt-3 flex items-center gap-2">

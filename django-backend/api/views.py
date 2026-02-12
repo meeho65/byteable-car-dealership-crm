@@ -4,7 +4,31 @@ from rest_framework.response import Response
 from rest_framework import status
 from .models import Customer, Vehicle
 from .serializers import CustomerSerializer, VehicleSerializer
+from .ai import generate_vehicle_description
 
+@api_view(["GET", "POST"])
+@parser_classes([MultiPartParser, FormParser, JSONParser])
+def vehicles(request):
+    if request.method == "GET":
+        vehicles_qs = Vehicle.objects.all()
+        serializer = VehicleSerializer(vehicles_qs, many=True)
+        return Response(serializer.data)
+
+    # If description not provided, generate it
+    data = request.data.copy()
+    if not data.get("description"):
+        make = data.get("make", "")
+        model = data.get("model", "")
+        year = data.get("year", "")
+        price = data.get("price", "")
+        data["description"] = generate_vehicle_description(make, model, year, price)
+
+    serializer = VehicleSerializer(data=data)
+    if serializer.is_valid():
+        serializer.save()
+        return Response(serializer.data, status=status.HTTP_201_CREATED)
+
+    return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
 
 @api_view(["GET", "POST"])
 @parser_classes([JSONParser, FormParser])   # form-style posting for customers

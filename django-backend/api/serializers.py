@@ -11,4 +11,5 @@ class CustomerSerializer(serializers.ModelSerializer):
 class VehicleSerializer(serializers.ModelSerializer):
     class Meta:
         model = Vehicle
-        fields = ["id", "customer", "make", "model", "year", "price", "picture"]
+        fields = ["id", "customer", "make", "model", "year", "price", "picture", "description"]
+

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Python
 backend/__pycache__/
 backend/*.pyc
@@ -10,4 +11,9 @@ frontend/node_modules/
 frontend/dist/
 
 # OS
+=======
+node_modules
+dist
+.env
+>>>>>>> 51d5b58b4ae2e23f6fd571111a78e8971f4fcbcc
 .DS_Store
